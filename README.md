@@ -1,161 +1,264 @@
 
 <div align="center">
 
-# 𝒏𝒂𝒎𝒓𝒂𝒕𝒉𝒂 𝒖𝒑𝒑𝒂𝒔𝒂𝒍𝒂 ✦
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=2D120D&height=180&section=header&text=namratha%20uppasala&fontSize=42&fontColor=FFF8E6&fontAlignY=45&desc=developer%20in%20progress.%20curious%20by%20nature.&descSize=15&descAlignY=72" />
 
-*developer in progress. curious by nature.*
+<br/>
 
-`Software Development` · `Data Science` · `AI & Automation`
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=23&duration=3000&pause=1000&color=940400&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Aspiring+Software+Developer;Data+Science+Enthusiast;Exploring+AI+and+Automation;Learning.+Building.+Evolving." />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/namrathauppasala2431)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/namrathauppasala8943/)
-[![Email](https://img.shields.io/badge/Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:namrathauppasala2005@gmail.com)
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-2D120D?style=for-the-badge&logo=github&logoColor=FFF8E6)](https://github.com/namrathauppasala2431)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-BFCFDE?style=for-the-badge&logo=linkedin&logoColor=2D120D)](https://www.linkedin.com/in/namrathauppasala8943/)
+[![Email](https://img.shields.io/badge/SAY_HI-940400?style=for-the-badge&logo=gmail&logoColor=FFF8E6)](mailto:namrathauppasala2005@gmail.com)
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=940400&height=3" />
 
 </div>
 
----
+<!-- ABOUT ME -->
 
-### ✦ a little about me
+<div align="center">
 
-```text
-namratha@github:~$ whoami
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFF8E6&height=65&text=01.%20a%20little%20about%20me&fontSize=25&fontColor=2D120D" />
 
-> Final-year CSE (Data Science) undergraduate
-> CMR Institute of Technology, Hyderabad
-> Passionate about building real-world solutions
-> Exploring AI, automation and software development
-> Curious learner and collaborative team player
+</div>
 
-namratha@github:~$ interests
+```yaml
+# namratha.yaml
 
-software-development/  data-science/
-artificial-intelligence/  automation/
-problem-solving/  web-development/
+name: Namratha Uppasala
+location: Hyderabad, India
 
-namratha@github:~$ current_status
+education:
+  degree: B.Tech in CSE (Data Science)
+  university: CMR Institute of Technology
+  cgpa: 8.81
 
-Learning. Building. Improving.
-Open to internships and graduate opportunities.
+interests:
+  - Software Development
+  - Artificial Intelligence
+  - Data Analytics
+  - Automation
+  - Problem Solving
+
+currently:
+  learning: Building scalable software solutions
+  exploring: AI and data-driven applications
+  status: Open to career opportunities
+
+philosophy: "Small steps. Meaningful impact."
 ```
 
----
+<div align="center">
 
-## ✦ things i've made
+![Software Development](https://img.shields.io/badge/Software_Development-940400?style=flat-square&logoColor=FFF8E6)
+![Data Science](https://img.shields.io/badge/Data_Science-BFCFDE?style=flat-square&logoColor=2D120D)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-2D120D?style=flat-square&logoColor=FFF8E6)
 
-<table>
+</div>
+
+<br/>
+
+<!-- PROJECTS -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFF8E6&height=65&text=02.%20things%20I've%20made&fontSize=25&fontColor=2D120D" />
+
+</div>
+
+<br/>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### Lifeline
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=940400&height=100&text=Lifeline&fontSize=28&fontColor=FFF8E6&desc=Emergency%20Assistance&descSize=12&descAlignY=78" />
 
-*Emergency Assistance Web Application*
+<h3>Lifeline</h3>
 
-A responsive web application that provides quick access to critical emergency resources through a simple, accessible and user-friendly interface.
+<p>
+A responsive emergency assistance web application providing quick access to critical emergency resources through an accessible, user-focused interface.
+</p>
 
-`Web Development` `Responsive Design`
+<img src="https://img.shields.io/badge/Responsive_Design-BFCFDE?style=flat-square&logoColor=2D120D" />
+<img src="https://img.shields.io/badge/Web_Development-2D120D?style=flat-square" />
 
 </td>
-<td width="50%" valign="top">
 
-### SpotOn
+<td width="50%" valign="top" align="center">
 
-*Smart Parking Spot Finder*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=2D120D&height=100&text=SpotOn&fontSize=28&fontColor=FFF8E6&desc=Smart%20Parking%20Finder&descSize=12&descAlignY=78" />
 
-A smart parking application designed to help users discover available parking spaces efficiently through an intuitive digital interface.
+<h3>SpotOn</h3>
 
-`Web Development` `Problem Solving`
+<p>
+A smart parking application designed to simplify parking discovery and help users locate available parking spaces through an intuitive interface.
+</p>
+
+<img src="https://img.shields.io/badge/Problem_Solving-BFCFDE?style=flat-square&logoColor=2D120D" />
+<img src="https://img.shields.io/badge/Web_Development-940400?style=flat-square" />
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## ✦ my toolbox
+<!-- SKILLS -->
 
 <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFF8E6&height=65&text=03.%20my%20toolbox&fontSize=25&fontColor=2D120D" />
+
+<br/><br/>
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java" />
+<img src="https://img.shields.io/badge/Python-2D120D?style=for-the-badge&logo=python&logoColor=FFF8E6" />
+<img src="https://img.shields.io/badge/Java_(Basic)-940400?style=for-the-badge&logo=openjdk&logoColor=FFF8E6" />
 
-### Web Development
+### Web Technologies
 
-<img src="https://skillicons.dev/icons?i=html,css" />
+<img src="https://img.shields.io/badge/HTML5-940400?style=for-the-badge&logo=html5&logoColor=FFF8E6" />
+<img src="https://img.shields.io/badge/CSS3-BFCFDE?style=for-the-badge&logo=css3&logoColor=2D120D" />
 
-### Tools & Technologies
+### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=github" />
-
-![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-</div>
+<img src="https://img.shields.io/badge/GitHub-0B0B0B?style=for-the-badge&logo=github&logoColor=FFF8E6" />
+<img src="https://img.shields.io/badge/ServiceNow-2D120D?style=for-the-badge&logoColor=FFF8E6" />
+<img src="https://img.shields.io/badge/Tableau-940400?style=for-the-badge&logo=tableau&logoColor=FFF8E6" />
 
 ### Computer Science Fundamentals
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-
----
-
-## ✦ certifications & learning
-
-| Certification | Organization |
-|---|---|
-| Certified System Administrator (CSA) | ServiceNow |
-| Certified Application Developer (CAD) | ServiceNow |
-| Data Analytics Job Simulation | Deloitte |
-| Basics of Python | Infosys Springboard |
-| Java 11 Essentials | Infosys Springboard |
-| AI Foundation | Hexart |
-
----
-
-## ✦ currently exploring
-
-- Artificial Intelligence and Automation
-- Data Analytics and Visualization
-- Data Structures and Algorithms
-- Scalable Software Applications
-- Building impactful real-world projects
-
----
-
-## ✦ github activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=namrathauppasala2431&show_icons=true&theme=github_dark&hide_border=true" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namrathauppasala2431&layout=compact&theme=github_dark&hide_border=true" width="40%" />
-
-<img src="https://streak-stats.demolab.com?user=namrathauppasala2431&theme=github-dark-blue&hide_border=true" width="65%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=namrathauppasala2431&theme=github-compact&hide_border=true" width="95%" />
+<img src="https://img.shields.io/badge/DSA-BFCFDE?style=flat-square" />
+<img src="https://img.shields.io/badge/OOP-940400?style=flat-square" />
+<img src="https://img.shields.io/badge/DBMS-2D120D?style=flat-square" />
+<img src="https://img.shields.io/badge/Operating_Systems-BFCFDE?style=flat-square" />
+<img src="https://img.shields.io/badge/Computer_Networks-940400?style=flat-square" />
 
 </div>
 
----
+<br/>
 
-## ✦ let's connect
+<!-- CERTIFICATIONS -->
 
 <div align="center">
 
-I'm always open to learning, collaborating and exploring new opportunities.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFF8E6&height=65&text=04.%20credentials%20and%20learning&fontSize=25&fontColor=2D120D" />
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/namrathauppasala8943/)
-[![Gmail](https://img.shields.io/badge/Drop_a_Mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:namrathauppasala2005@gmail.com)
+<br/><br/>
 
----
+<table>
+<tr>
+<th>Certification</th>
+<th>Issued by</th>
+</tr>
+<tr>
+<td>Certified System Administrator (CSA)</td>
+<td><img src="https://img.shields.io/badge/ServiceNow-940400?style=flat-square" /></td>
+</tr>
+<tr>
+<td>Certified Application Developer (CAD)</td>
+<td><img src="https://img.shields.io/badge/ServiceNow-940400?style=flat-square" /></td>
+</tr>
+<tr>
+<td>Data Analytics Job Simulation</td>
+<td><img src="https://img.shields.io/badge/Deloitte-2D120D?style=flat-square" /></td>
+</tr>
+<tr>
+<td>Basics of Python</td>
+<td><img src="https://img.shields.io/badge/Infosys_Springboard-BFCFDE?style=flat-square" /></td>
+</tr>
+<tr>
+<td>Java 11 Essentials</td>
+<td><img src="https://img.shields.io/badge/Infosys_Springboard-BFCFDE?style=flat-square" /></td>
+</tr>
+<tr>
+<td>AI Foundation</td>
+<td><img src="https://img.shields.io/badge/Hexart-940400?style=flat-square" /></td>
+</tr>
+</table>
 
-*always learning. always building. always evolving.*
+</div>
 
-✦
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=namrathauppasala2431&color=grey&style=flat-square&label=profile+views" />
+<!-- GITHUB STATISTICS -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFF8E6&height=65&text=05.%20behind%20the%20commits&fontSize=25&fontColor=2D120D" />
+
+<br/><br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=namrathauppasala2431&show_icons=true&bg_color=0B0B0B&title_color=BFCFDE&text_color=FFF8E6&icon_color=940400&border_color=2D120D&border_radius=12" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=namrathauppasala2431&layout=compact&bg_color=0B0B0B&title_color=BFCFDE&text_color=FFF8E6&border_color=2D120D&border_radius=12" />
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=namrathauppasala2431&background=0B0B0B&border=2D120D&stroke=BFCFDE&ring=940400&fire=940400&currStreakNum=FFF8E6&sideNums=FFF8E6&currStreakLabel=BFCFDE&sideLabels=BFCFDE&dates=BFCFDE&border_radius=12" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=namrathauppasala2431&bg_color=0B0B0B&color=BFCFDE&line=940400&point=FFF8E6&area=true&area_color=940400&hide_border=true&radius=12" />
+
+</div>
+
+<br/>
+
+<!-- COLLAPSIBLE SECTION -->
+
+<details>
+<summary><b>✦ More about my developer journey</b></summary>
+
+<br/>
+
+I am passionate about exploring how technology can solve
+real-world challenges and improve everyday experiences.
+
+My goal is to continuously strengthen my technical
+knowledge, contribute to meaningful projects and grow
+as a software developer.
+
+**Currently focusing on:**
+
+- Data Structures and Algorithms
+- Artificial Intelligence and Automation
+- Data Analytics and Visualization
+- Software Development
+
+</details>
+
+<br/>
+
+<!-- CONTACT -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFF8E6&height=65&text=06.%20let's%20connect&fontSize=25&fontColor=2D120D" />
+
+<br/><br/>
+
+*Good ideas begin with a conversation.*
+
+I'm always open to learning, collaboration and new opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-BFCFDE?style=for-the-badge&logo=linkedin&logoColor=2D120D)](https://www.linkedin.com/in/namrathauppasala8943/)
+
+[![Email](https://img.shields.io/badge/DROP_A_MAIL-940400?style=for-the-badge&logo=gmail&logoColor=FFF8E6)](mailto:namrathauppasala2005@gmail.com)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=namrathauppasala2431&color=940400&style=flat-square&label=VISITORS" />
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=2D120D&height=100&text=always%20learning.%20always%20evolving.&fontSize=19&fontColor=FFF8E6" />
 
 </div>
