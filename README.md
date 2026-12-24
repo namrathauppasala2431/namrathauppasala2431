@@ -44,16 +44,109 @@
 
 </div>
 
-<img src="credentials.svg" width="100%" alt="Credentials and learning" />
 
-| Credential | Organization |
-| :--- | :--- |
-| Certified System Administrator (CSA) | ServiceNow |
-| Certified Application Developer (CAD) | ServiceNow |
-| Data Analytics Job Simulation | Deloitte |
-| Basics of Python | Infosys Springboard |
-| Java 11 Essentials | Infosys Springboard |
-| AI Foundation | Hexart |
+<!-- CERTIFICATIONS -->
+
+<img src="credentials.svg" width="100%" alt="Credentials and Milestones"/>
+
+<br/><br/>
+
+<table width="100%">
+
+<tr>
+
+<td width="50%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/ServiceNow-CSA-940400?style=for-the-badge&labelColor=2D120D" />
+
+<h3>Certified System Administrator</h3>
+
+<i>ServiceNow</i>
+
+<br/><br/>
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/ServiceNow-CAD-2D120D?style=for-the-badge&labelColor=940400" />
+
+<h3>Certified Application Developer</h3>
+
+<i>ServiceNow</i>
+
+<br/><br/>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/Deloitte-Data_Analytics-BFCFDE?style=for-the-badge&logo=deloitte&logoColor=FFF8E6&labelColor=2D120D" />
+
+<h3>Data Analytics Job Simulation</h3>
+
+<i>Deloitte</i>
+
+<br/><br/>
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/Python-Essentials-940400?style=for-the-badge&logo=python&logoColor=FFF8E6&labelColor=2D120D" />
+
+<h3>Basics of Python</h3>
+
+<i>Infosys Springboard</i>
+
+<br/><br/>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/Java-11_Essentials-2D120D?style=for-the-badge&logo=openjdk&logoColor=FFF8E6&labelColor=940400" />
+
+<h3>Java 11 Essentials</h3>
+
+<i>Infosys Springboard</i>
+
+<br/><br/>
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-Foundation-940400?style=for-the-badge&labelColor=2D120D" />
+
+<h3>AI Foundation</h3>
+
+<i>Hexart</i>
+
+<br/><br/>
+
+</td>
+
+</tr>
+
+</table>
+
+<div align="center">
+
+<sub><i>Continuous learning. Meaningful growth.</i></sub>
+
+</div>
+
+<br/>
+
 
 <details>
 <summary><b>✦ More about me</b></summary>
