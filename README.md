@@ -1,26 +1,26 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Namratha Uppasala — developer in progress, curious by nature" />
+  <img src="header.svg" width="100%" alt="Namratha Uppasala — developer in progress, curious by nature" />
   <br/><br/>
   <a href="https://github.com/namrathauppasala2431?tab=repositories">✦ PROJECTS</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/namrathauppasala8943/">LINKEDIN</a> &nbsp; · &nbsp;
   <a href="mailto:namrathauppasala2005@gmail.com">SAY HI</a>
   <br/><br/>
-  <img src="assets/terminal.svg" width="100%" alt="Final-year CSE Data Science undergraduate at CMR Institute of Technology, Hyderabad. Interested in software, AI, automation and problem solving." />
+  <img src="terminal.svg" width="100%" alt="Final-year CSE Data Science undergraduate at CMR Institute of Technology, Hyderabad. Interested in software, AI, automation and problem solving." />
   <p><sub>curious about technology · focused on meaningful solutions · always learning</sub></p>
 </div>
 
-<img src="assets/projects.svg" width="100%" alt="Things I've made" />
+<img src="projects.svg" width="100%" alt="Things I've made" />
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<img src="assets/lifeline.svg" width="100%" alt="Lifeline conceptual interface illustration" />
+<img src="lifeline.svg" width="100%" alt="Lifeline conceptual interface illustration" />
 <h3>Lifeline</h3>
 <p>A responsive emergency assistance web application providing quick access to critical emergency resources through an accessible, user-focused interface.</p>
 <sub>web development · responsive design</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/spoton.svg" width="100%" alt="SpotOn conceptual interface illustration" />
+<img src="spoton.svg" width="100%" alt="SpotOn conceptual interface illustration" />
 <h3>SpotOn</h3>
 <p>A smart parking application designed to help users locate available parking spaces efficiently through an intuitive interface.</p>
 <sub>web development · problem solving</sub>
@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-<img src="assets/toolbox.svg" width="100%" alt="My toolbox" />
+<img src="toolbox.svg" width="100%" alt="My toolbox" />
 
 <div align="center">
 
@@ -44,7 +44,7 @@
 
 </div>
 
-<img src="assets/credentials.svg" width="100%" alt="Credentials and learning" />
+<img src="credentials.svg" width="100%" alt="Credentials and learning" />
 
 | Credential | Organization |
 | :--- | :--- |
@@ -62,7 +62,7 @@ B.Tech in CSE (Data Science), CMR Institute of Technology, Hyderabad. CGPA: 8.81
 
 </details>
 
-<img src="assets/contact.svg" width="100%" alt="Let's connect" />
+<img src="contact.svg" width="100%" alt="Let's connect" />
 
 <div align="center">
 
@@ -70,5 +70,5 @@ B.Tech in CSE (Data Science), CMR Institute of Technology, Hyderabad. CGPA: 8.81
 
 [LinkedIn](https://www.linkedin.com/in/namrathauppasala8943/) · [Email](mailto:namrathauppasala2005@gmail.com) · [GitHub](https://github.com/namrathauppasala2431)
 
-<img src="assets/footer.svg" width="100%" alt="Always learning. Always building." />
+<img src="footer.svg" width="100%" alt="Always learning. Always building." />
 </div>
