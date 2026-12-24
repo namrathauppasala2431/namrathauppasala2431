@@ -68,7 +68,23 @@ B.Tech in CSE (Data Science), CMR Institute of Technology, Hyderabad. CGPA: 8.81
 
 *Good ideas begin with a conversation.*
 
-[LinkedIn](https://www.linkedin.com/in/namrathauppasala8943/) · [Email](mailto:namrathauppasala2005@gmail.com) · [GitHub](https://github.com/namrathauppasala2431)
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/namrathauppasala8943/">
+  <img src="https://img.shields.io/badge/LINKEDIN-BFCFDE?style=for-the-badge&logo=linkedin&logoColor=2D120D" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:namrathauppasala2005@gmail.com">
+  <img src="https://img.shields.io/badge/SAY_HELLO-940400?style=for-the-badge&logo=gmail&logoColor=FFF8E6" alt="Email"/>
+</a>
+&nbsp;
+<a href="https://github.com/namrathauppasala2431">
+  <img src="https://img.shields.io/badge/GITHUB-2D120D?style=for-the-badge&logo=github&logoColor=FFF8E6" alt="GitHub"/>
+</a>
+
+</div>
+
 
 <img src="footer.svg" width="100%" alt="Always learning. Always building." />
 </div>
